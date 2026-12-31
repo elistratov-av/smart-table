@@ -24,6 +24,7 @@ function collectState() {
     const state = processFormData(new FormData(sampleTable.container));
     const rowsPerPage = parseInt(state.rowsPerPage);  // приведём количество страниц к числу
     const page = parseInt(state.page ?? 1);           // номер страницы по умолчанию 1 и тоже число
+    state.total = [state.totalFrom, state.totalTo];   // приводим фильтр диапазона к массиву
 
     return {
         ...state,

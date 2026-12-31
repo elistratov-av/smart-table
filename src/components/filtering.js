@@ -17,7 +17,7 @@ export function initFiltering(elements, indexes) {
                         return option;
                       })
         )
-     })
+     });
 
     return (data, state, action) => {
         // @todo: #4.2 — обработать очистку поля
